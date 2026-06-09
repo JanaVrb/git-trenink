@@ -1,1 +1,2 @@
 Moje prvni git cviceni
+Dnes se učím git
